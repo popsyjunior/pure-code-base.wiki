@@ -1,2 +1,1 @@
-The objective of this project is have an app that developers will find handy.
-Especially for those of us that use boilerplate code and templates to start up our projects.
+The objective of this project is have an app that developers will find handy for cleaning up before publishing their projects. It's a solution that is meant to encourage code-reuse without redundancy. PCB is made especially for those of us that use boilerplate code and templates to start up our projects.
